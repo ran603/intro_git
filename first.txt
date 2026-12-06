@@ -3,3 +3,4 @@ Gitの練習をしてきます。
 .git add
 .git config
 .git rm
+.git status
