@@ -2,3 +2,4 @@ Gitの練習をしてきます。
 やっぱりやめます
 .git add
 .git config
+.git rm
